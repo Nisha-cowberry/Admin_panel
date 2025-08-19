@@ -1,0 +1,86 @@
+{% extends "dashboard/base.html" %}
+
+{% block start %}
+     <div class="main-panel">
+          <div class="content-wrapper">
+            <div class="row justify-content-center">
+              <div class="col-lg-8 grid-margin stretch-card">
+                <div class="card">
+                  <div class="card-body">
+                    <h4 class="card-title">User Registration Form</h4>
+                    <p class="card-description">Fill in the user details below</p>
+
+                    <form class="forms-sample">
+                      <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" class="form-control" id="firstName" name="first_name" placeholder="First Name">
+                      </div>
+
+                      <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" class="form-control" id="lastName" name="last_name" placeholder="Last Name">
+                      </div>
+
+                       <div class="form-group">
+                        <label for="lastName">Username</label>
+                        <input type="text" class="form-control" id="username" name="username" placeholder="Username">
+                      </div>
+
+                      <div class="form-group">
+                        <label for="userEmail">Email</label>
+                        <input type="email" class="form-control" id="userEmail" name="email" placeholder="Email">
+                      </div>
+
+                      <div class="form-group">
+                        <label for="userPassword">Password</label>
+                        <input type="password" class="form-control" id="userPassword" name="password" placeholder="Password">
+                      </div>
+
+                      <div class="form-group">
+                        <label for="userRole">Role</label>
+                        <select class="form-select" id="userRole" name="role">
+                          <option value="">Select Role</option>
+                          <option value="admin">Admin</option>
+                          <option value="manager">Manager</option>
+                          <option value="employee">Employee</option>
+                        </select>
+                      </div>
+
+                      <div class="form-group">
+                        <label for="userDepartment">Department</label>
+                        <select class="form-select" id="userDepartment" name="department">
+                          <option value="">Select Department</option>
+                          <option value="hr">HR</option>
+                          <option value="sales">Sales</option>
+                          <option value="engineering">Engineering</option>
+                          <option value="marketing">Marketing</option>
+                        </select>
+                      </div>
+
+                      <div class="form-group">
+                        <label for="userMobile">Mobile Number</label>
+                        <input type="text" class="form-control" id="userMobile" name="mobile" placeholder="Mobile Number">
+                      </div>
+
+                      <div class="form-group">
+                        <label for="userDate">DOB</label>
+                        <input type="date" class="form-control" id="userDate" name="dob">
+                      </div>
+
+                      <button type="submit" class="btn btn-primary me-2">Submit</button>
+                      <button type="reset" class="btn btn-light">Cancel</button>
+                    </form>
+                    {% if messages %}
+            {% for message in messages %}
+            {% if message.tags %}
+            <script>alert("{{ message }}")</script> 
+            {% endif %}
+            {% endfor %}
+            {% endif %}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+    {% endblock %}

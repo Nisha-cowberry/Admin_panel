@@ -1,0 +1,5 @@
+id,first_name,middle_name,last_name,contact,active,fpo_id,member_type,emergency_no,created_at,updated_at,deleted_at,aadhaar_card_number,unique_no,approved_by,approved_at,verify,onboarding_step,total_area,organic_area,last_use_of_forbidden_products_date,registration_date,unique_code,tracenet_code,document_type_id,id_proof_number,id_verified,gender
+1,Ashwinkumar,,Patel,9925032830,True,,,,2025-08-19 11:42:34.492282,2025-08-19 11:42:34.492285,,646095598617,2001,,,,,2.938,2.938,2023-12-21,2024-02-26,2001,GJ0711004885,,,,
+2,Bharatsang,,Rathod,9664579911,True,,,,2025-08-19 11:42:34.493585,2025-08-19 11:42:34.493586,,852919333147,002002,,,,,9.93,2.436,2023-12-03,2024-02-26,002002,GJ0711004775,,,,
+3,Sardarsang,,Rathod,9426030458,True,,,,2025-08-19 11:42:34.494505,2025-08-19 11:42:34.494506,,682128971574,002003,,,,,4.28,1.949,2023-12-12,2024-02-26,002003,GJ0711004776,,,,
+4,Anand,,Khadshliya,9898692365,True,,,,2025-08-19 11:42:34.495342,2025-08-19 11:42:34.495343,,636993015936,002004,,,,,1.33,1.137,2023-12-24,2024-02-26,002004,GJ0711004778,,,,

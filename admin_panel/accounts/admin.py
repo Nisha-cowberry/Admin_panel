@@ -1,0 +1,19 @@
+
+
+# Register your models here.
+# accounts/admin.py
+from django.contrib import admin
+from django.contrib.auth.admin import UserAdmin
+from .models import User
+
+class CustomUserAdmin(UserAdmin):
+    model = User
+    list_display = ('username', 'email', 'first_name', 'last_name', 'role', 'department', 'mobile', 'dob')
+    fieldsets = UserAdmin.fieldsets + (
+        (None, {'fields': ('mobile', 'dob', 'role', 'department')}),
+    )
+    add_fieldsets = UserAdmin.add_fieldsets + (
+        (None, {'fields': ('mobile', 'dob', 'role', 'department')}),
+    )
+
+admin.site.register(User, CustomUserAdmin)

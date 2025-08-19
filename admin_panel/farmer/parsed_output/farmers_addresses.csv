@@ -1,0 +1,5 @@
+id,addressable_type,addressable_id,atype,street,landmark,city,tahsil,district,state_id,country_id,pincode,created_at,updated_at
+1,Farmer,1,permanent,,,Parchanm,Dhandhuka,Ahmedabad,Gujarat,,380058,2025-08-19 11:42:34.492855,2025-08-19 11:42:34.492856
+2,Farmer,2,permanent,,,Chhasiyana,Dhandhuka,Ahmedabad,Gujarat,,382460,2025-08-19 11:42:34.493821,2025-08-19 11:42:34.493821
+3,Farmer,3,permanent,,,Chhasiyana,Dhandhuka,Ahmedabad,Gujarat,,382460,2025-08-19 11:42:34.494706,2025-08-19 11:42:34.494707
+4,Farmer,4,permanent,,,Galsana,Dhandhuka,Ahmedabad,Gujarat,,363610,2025-08-19 11:42:34.495532,2025-08-19 11:42:34.495533

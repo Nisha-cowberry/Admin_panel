@@ -1,0 +1,214 @@
+[
+    {
+        "farmers": {
+            "unique_no": "None",
+            "tracenet_code": "",
+            "first_name": "",
+            "middle_name": "",
+            "last_name": "",
+            "aadhaar_card_number": "",
+            "contact": "",
+            "total_area": 0,
+            "organic_area": 0,
+            "last_use_of_forbidden_products_date": null,
+            "registration_date": null,
+            "tracnet_date_of_registration": null
+        },
+        "address": {
+            "city": "",
+            "tahsil": "",
+            "district": "",
+            "state": "",
+            "pincode": ""
+        },
+        "land": {
+            "field_no": "",
+            "latitude": "",
+            "longitude": "",
+            "current_organic_status": ""
+        },
+        "seed_management": {
+            "crop_name": "",
+            "treated_status": ""
+        },
+        "fertility_management": {
+            "input_name": "",
+            "input_source": ""
+        },
+        "pest_management": {
+            "input_name": "",
+            "input_source": "",
+            "irrigation": ""
+        },
+        "internal_inspection": {
+            "date_of_internal_inspection": null,
+            "name_of_internal_inspection": "",
+            "contact_number": "",
+            "result_of_internal_inspection": ""
+        },
+        "season_crop": {
+            "season": "",
+            "crop_name": "",
+            "area": 0
+        }
+    },
+    {
+        "farmers": {
+            "unique_no": "None",
+            "tracenet_code": "",
+            "first_name": "",
+            "middle_name": "",
+            "last_name": "",
+            "aadhaar_card_number": "",
+            "contact": "",
+            "total_area": 0,
+            "organic_area": 0,
+            "last_use_of_forbidden_products_date": null,
+            "registration_date": null,
+            "tracnet_date_of_registration": null
+        },
+        "address": {
+            "city": "",
+            "tahsil": "",
+            "district": "",
+            "state": "",
+            "pincode": ""
+        },
+        "land": {
+            "field_no": "",
+            "latitude": "",
+            "longitude": "",
+            "current_organic_status": ""
+        },
+        "seed_management": {
+            "crop_name": "",
+            "treated_status": ""
+        },
+        "fertility_management": {
+            "input_name": "",
+            "input_source": ""
+        },
+        "pest_management": {
+            "input_name": "",
+            "input_source": "",
+            "irrigation": ""
+        },
+        "internal_inspection": {
+            "date_of_internal_inspection": null,
+            "name_of_internal_inspection": "",
+            "contact_number": "",
+            "result_of_internal_inspection": ""
+        },
+        "season_crop": {
+            "season": "",
+            "crop_name": "",
+            "area": 0
+        }
+    },
+    {
+        "farmers": {
+            "unique_no": "None",
+            "tracenet_code": "",
+            "first_name": "",
+            "middle_name": "",
+            "last_name": "",
+            "aadhaar_card_number": "",
+            "contact": "",
+            "total_area": 0,
+            "organic_area": 0,
+            "last_use_of_forbidden_products_date": null,
+            "registration_date": null,
+            "tracnet_date_of_registration": null
+        },
+        "address": {
+            "city": "",
+            "tahsil": "",
+            "district": "",
+            "state": "",
+            "pincode": ""
+        },
+        "land": {
+            "field_no": "",
+            "latitude": "",
+            "longitude": "",
+            "current_organic_status": ""
+        },
+        "seed_management": {
+            "crop_name": "",
+            "treated_status": ""
+        },
+        "fertility_management": {
+            "input_name": "",
+            "input_source": ""
+        },
+        "pest_management": {
+            "input_name": "",
+            "input_source": "",
+            "irrigation": ""
+        },
+        "internal_inspection": {
+            "date_of_internal_inspection": null,
+            "name_of_internal_inspection": "",
+            "contact_number": "",
+            "result_of_internal_inspection": ""
+        },
+        "season_crop": {
+            "season": "",
+            "crop_name": "",
+            "area": 0
+        }
+    },
+    {
+        "farmers": {
+            "unique_no": "None",
+            "tracenet_code": "",
+            "first_name": "",
+            "middle_name": "",
+            "last_name": "",
+            "aadhaar_card_number": "",
+            "contact": "",
+            "total_area": 0,
+            "organic_area": 0,
+            "last_use_of_forbidden_products_date": null,
+            "registration_date": null,
+            "tracnet_date_of_registration": null
+        },
+        "address": {
+            "city": "",
+            "tahsil": "",
+            "district": "",
+            "state": "",
+            "pincode": ""
+        },
+        "land": {
+            "field_no": "",
+            "latitude": "",
+            "longitude": "",
+            "current_organic_status": ""
+        },
+        "seed_management": {
+            "crop_name": "",
+            "treated_status": ""
+        },
+        "fertility_management": {
+            "input_name": "",
+            "input_source": ""
+        },
+        "pest_management": {
+            "input_name": "",
+            "input_source": "",
+            "irrigation": ""
+        },
+        "internal_inspection": {
+            "date_of_internal_inspection": null,
+            "name_of_internal_inspection": "",
+            "contact_number": "",
+            "result_of_internal_inspection": ""
+        },
+        "season_crop": {
+            "season": "",
+            "crop_name": "",
+            "area": 0
+        }
+    }
+]

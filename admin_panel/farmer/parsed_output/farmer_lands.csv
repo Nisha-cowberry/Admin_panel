@@ -1,0 +1,5 @@
+id,farmer_id,city,tahsil,district,state_id,survey_number,area_acres,attachment,created_at,updated_at,field_no,latitude,longitude,current_organic_status,conversion
+1,1,Parchanm,Dhandhuka,Ahmedabad,Gujarat,,7.259945,,2025-08-19 11:42:34.492874,2025-08-19 11:42:34.492874,,,,C1,
+2,2,Chhasiyana,Dhandhuka,Ahmedabad,Gujarat,,24.537526,,2025-08-19 11:42:34.493847,2025-08-19 11:42:34.493848,,,,C1,
+3,3,Chhasiyana,Dhandhuka,Ahmedabad,Gujarat,,10.576094,,2025-08-19 11:42:34.494719,2025-08-19 11:42:34.494719,,,,C1,
+4,4,Galsana,Dhandhuka,Ahmedabad,Gujarat,,3.286497,,2025-08-19 11:42:34.495544,2025-08-19 11:42:34.495545,,,,C1,

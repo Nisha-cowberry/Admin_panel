@@ -1,0 +1,13 @@
+id,farmer_id,season_id,crop_id,crop_name,area,estimated_yield,dry_estimated_yield,created_at,updated_at,harvest_yield,sowing_date,actual_harvest_date,actual_dry_harvest_date,hsn_code_id
+1,1,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,Wheat,2.938,19.9784,,2025-08-19 11:42:34.493355,2025-08-19 11:42:34.493355,,,,,
+2,1,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,Pasturage,2.938,7.345,,2025-08-19 11:42:34.493364,2025-08-19 11:42:34.493365,,,,,
+3,2,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,SORGHUM,0.812,2.031,,2025-08-19 11:42:34.494300,2025-08-19 11:42:34.494301,,,,,
+4,2,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,MOONG,0.406,0.203,,2025-08-19 11:42:34.494306,2025-08-19 11:42:34.494307,,,,,
+5,2,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,SESAME,0.406,0.3248,,2025-08-19 11:42:34.494311,2025-08-19 11:42:34.494312,,,,,
+6,2,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,GUAVA,1.624,17.052,,2025-08-19 11:42:34.494316,2025-08-19 11:42:34.494316,,,,,
+7,3,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,WHEAT,1.949,4.8725,,2025-08-19 11:42:34.495147,2025-08-19 11:42:34.495147,,,,,
+8,3,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,Pasturage,1.949,7.4062,,2025-08-19 11:42:34.495152,2025-08-19 11:42:34.495152,,,,,
+9,3,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,,1.949,4.8725,,2025-08-19 11:42:34.495161,2025-08-19 11:42:34.495161,,,,,
+10,4,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,Sesame,1.137,3.9795,,2025-08-19 11:42:34.496009,2025-08-19 11:42:34.496009,,,,,
+11,4,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,Pasturage,1.137,4.3206,,2025-08-19 11:42:34.496014,2025-08-19 11:42:34.496014,,,,,
+12,4,Season (Kharif/Rabi/Zaid) & Year: 2023-2024,,,1.137,0.9096,,2025-08-19 11:42:34.496018,2025-08-19 11:42:34.496019,,,,,

@@ -1,0 +1,9 @@
+id,farmer_id,input_name,input_source,created_at,updated_at
+1,1,"Cow Dung , Jeevamrut",on-farm Preparation,2025-08-19 11:42:34.493406,2025-08-19 11:42:34.493406
+2,1,"Agni Astra, Sapthadhanyankur, Jeevamrit, Jalaamrit",on-farm Preparation,2025-08-19 11:42:34.493423,2025-08-19 11:42:34.493424
+3,2,Jeevamrt,on-farm Preparation,2025-08-19 11:42:34.494351,2025-08-19 11:42:34.494352
+4,2,"Brahmastra, Neem Paste",on-farm Preparation,2025-08-19 11:42:34.494365,2025-08-19 11:42:34.494366
+5,3,jeevamrut ,on-farm Preparation,2025-08-19 11:42:34.495190,2025-08-19 11:42:34.495191
+6,3,"Agni Astra, Sapthadhanyankur, Jeevamrit, Jalaamrit",on-farm Preparation,2025-08-19 11:42:34.495205,2025-08-19 11:42:34.495206
+7,4,Cow Dung ,on-farm Preparation,2025-08-19 11:42:34.496048,2025-08-19 11:42:34.496049
+8,4,"Beejamrit, Dasparni Ark",on-farm Preparation,2025-08-19 11:42:34.496062,2025-08-19 11:42:34.496063

@@ -1,0 +1,5 @@
+id,farmer_id,date_of_internal_inspection,name_of_internal_inspection,result_of_internal_inspection,created_at,updated_at,contact_number,inspection_id
+1,1,2024-04-27,Jaina Gajjar,Approved,2025-08-19 11:42:34.493030,2025-08-19 11:42:34.493031,9512696678,
+2,2,2024-04-20,Zeel Patel,Approved,2025-08-19 11:42:34.493981,2025-08-19 11:42:34.493982,7436001717,
+3,3,2024-04-20,Namrata Parmar,Approved,2025-08-19 11:42:34.494841,2025-08-19 11:42:34.494842,9484995391,
+4,4,2024-04-19,Zeel Patel,Approved,2025-08-19 11:42:34.495667,2025-08-19 11:42:34.495667,7436001717,

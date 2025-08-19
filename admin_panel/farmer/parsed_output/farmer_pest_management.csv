@@ -1,0 +1,5 @@
+id,farmer_id,input_name,input_source,irrigation,created_at,updated_at
+1,1,"Agni Astra, Sapthadhanyankur, Jeevamrit, Jalaamrit",on-farm Preparation,Rainfed,2025-08-19 11:42:34.493453,2025-08-19 11:42:34.493454
+2,2,"Brahmastra, Neem Paste",on-farm Preparation,Irigated,2025-08-19 11:42:34.494391,2025-08-19 11:42:34.494392
+3,3,"Agni Astra, Sapthadhanyankur, Jeevamrit, Jalaamrit",on-farm Preparation,Irigated,2025-08-19 11:42:34.495230,2025-08-19 11:42:34.495230
+4,4,"Beejamrit, Dasparni Ark",on-farm Preparation,Irigated,2025-08-19 11:42:34.496086,2025-08-19 11:42:34.496086
