@@ -22,4 +22,5 @@ urlpatterns = [
     path('',include('accounts.urls')),
     path('',include('dashboard.urls')),
     path('',include('farmer.urls')),
+    path('api/', include('api.urls')),
 ]

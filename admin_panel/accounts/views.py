@@ -56,12 +56,12 @@ def login_view(request):
             print("invlaid email or password")
             messages.error(request, "Invalid email or password.")
             
-    
     return render(request, "accounts/login.html")
+
 
 def logout_view(request):
     logout(request)
-    return redirect("login")
+    return redirect("/login")
 
 # #login_required
 # def dashboard_view(request):

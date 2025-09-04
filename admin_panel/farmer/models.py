@@ -34,6 +34,16 @@ class City(models.Model):
     def __str__(self):
         return self.name
 
+class Inspection(models.Model):
+    name = models.CharField(max_length=150)
+    slug = models.SlugField(unique=True)
+    active = models.BooleanField(default=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+    def __str__(self):
+        return self.name
+
 
 class HsnCode(models.Model):
     name = models.CharField(max_length=150)
@@ -47,20 +57,9 @@ class HsnCode(models.Model):
     def __str__(self):
         return f"{self.name} ({self.code})"
 
-
-class Inspection(models.Model):
-    name = models.CharField(max_length=150)
-    slug = models.SlugField(unique=True)
-    active = models.BooleanField(default=True)
-    created_at = models.DateTimeField(auto_now_add=True)
-    updated_at = models.DateTimeField(auto_now=True)
-
-    def __str__(self):
-        return self.name
-
-
 class Crop(models.Model):
     name = models.CharField(max_length=150)
+    hsn_code = models.ForeignKey(HsnCode, on_delete=models.SET_NULL, blank=True, null=True)
     active = models.BooleanField(default=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
@@ -224,6 +223,7 @@ class FarmerSeasonCrop(models.Model):
     hsn_code = models.ForeignKey(HsnCode, on_delete=models.SET_NULL, blank=True, null=True)
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
+    actual_yield = models.DecimalField(max_digits=10, decimal_places=2, blank=True, null=True)
 
 
 class FarmerSeedManagement(models.Model):

@@ -1,86 +1,114 @@
 {% extends "dashboard/base.html" %}
 
 {% block start %}
-     <div class="main-panel">
-          <div class="content-wrapper">
-            <div class="row justify-content-center">
-              <div class="col-lg-8 grid-margin stretch-card">
-                <div class="card">
-                  <div class="card-body">
-                    <h4 class="card-title">User Registration Form</h4>
-                    <p class="card-description">Fill in the user details below</p>
+<div class="main-panel">
+  <div class="content-wrapper">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 grid-margin stretch-card">
+        <div class="card">
+          <div class="card-body">
+            <h4 class="card-title">Leave Application Form</h4>
+            <p class="card-description">Fill in the leave details below</p>
 
-                    <form class="forms-sample">
-                      <div class="form-group">
-                        <label for="firstName">First Name</label>
-                        <input type="text" class="form-control" id="firstName" name="first_name" placeholder="First Name">
-                      </div>
-
-                      <div class="form-group">
-                        <label for="lastName">Last Name</label>
-                        <input type="text" class="form-control" id="lastName" name="last_name" placeholder="Last Name">
-                      </div>
-
-                       <div class="form-group">
-                        <label for="lastName">Username</label>
-                        <input type="text" class="form-control" id="username" name="username" placeholder="Username">
-                      </div>
-
-                      <div class="form-group">
-                        <label for="userEmail">Email</label>
-                        <input type="email" class="form-control" id="userEmail" name="email" placeholder="Email">
-                      </div>
-
-                      <div class="form-group">
-                        <label for="userPassword">Password</label>
-                        <input type="password" class="form-control" id="userPassword" name="password" placeholder="Password">
-                      </div>
-
-                      <div class="form-group">
-                        <label for="userRole">Role</label>
-                        <select class="form-select" id="userRole" name="role">
-                          <option value="">Select Role</option>
-                          <option value="admin">Admin</option>
-                          <option value="manager">Manager</option>
-                          <option value="employee">Employee</option>
-                        </select>
-                      </div>
-
-                      <div class="form-group">
-                        <label for="userDepartment">Department</label>
-                        <select class="form-select" id="userDepartment" name="department">
-                          <option value="">Select Department</option>
-                          <option value="hr">HR</option>
-                          <option value="sales">Sales</option>
-                          <option value="engineering">Engineering</option>
-                          <option value="marketing">Marketing</option>
-                        </select>
-                      </div>
-
-                      <div class="form-group">
-                        <label for="userMobile">Mobile Number</label>
-                        <input type="text" class="form-control" id="userMobile" name="mobile" placeholder="Mobile Number">
-                      </div>
-
-                      <div class="form-group">
-                        <label for="userDate">DOB</label>
-                        <input type="date" class="form-control" id="userDate" name="dob">
-                      </div>
-
-                      <button type="submit" class="btn btn-primary me-2">Submit</button>
-                      <button type="reset" class="btn btn-light">Cancel</button>
-                    </form>
-                    {% if messages %}
-            {% for message in messages %}
-            {% if message.tags %}
-            <script>alert("{{ message }}")</script> 
-            {% endif %}
-            {% endfor %}
-            {% endif %}
-                  </div>
-                </div>
+            <form class="forms-sample" method="POST">
+              {% csrf_token %}
+              
+              <!-- Employee Name -->
+              <div class="form-group">
+                <label for="empName">Name</label>
+                <input type="text" class="form-control" id="empName" name="name"
+                  placeholder="Enter your name" value="{{ leave.name|default:'' }}">
               </div>
-            </div>
-          </div>
 
-    {% endblock %}
+              <!-- Department -->
+              <div class="form-group">
+                <label for="empDept">Department</label>
+                <select class="form-select" id="empDept" name="department">
+                  <option value="">Select Department</option>
+                  <option value="hr" {% if leave and leave.department == "hr" %}selected{% endif %}>HR</option>
+                  <option value="account" {% if leave and leave.department == "account" %}selected{% endif %}>Account</option>
+                  <option value="procurement" {% if leave and leave.department == "procurement" %}selected{% endif %}>Procurement</option>
+                  <option value="marketing" {% if leave and leave.department == "marketing" %}selected{% endif %}>Marketing</option>
+                  <option value="it" {% if leave and leave.department == "it" %}selected{% endif %}>IT</option>
+                </select>
+              </div>
+
+              <!-- Leave Type -->
+              <div class="form-group">
+                <label for="leaveType">Leave Type</label>
+                <select class="form-select" id="leaveType" name="leave_type">
+                  <option value="">Select Leave Type</option>
+                  <option value="casual" {% if leave and leave.leave_type == "casual" %}selected{% endif %}>Casual Leave</option>
+                  <option value="sick" {% if leave and leave.leave_type == "sick" %}selected{% endif %}>Sick Leave</option>
+                  <option value="paid" {% if leave and leave.leave_type == "paid" %}selected{% endif %}>Paid Leave</option>
+                </select>
+              </div>
+
+              <!-- From Date / To Date -->
+              <div class="form-group">
+                <label for="fromDate">From Date</label>
+                <input type="date" class="form-control" id="fromDate" name="from_date" 
+                  value="{{ leave.from_date|date:'Y-m-d' }}">
+              </div>
+
+              <div class="form-group">
+                <label for="toDate">To Date</label>
+                <input type="date" class="form-control" id="toDate" name="to_date"
+                  value="{{ leave.to_date|date:'Y-m-d' }}">
+              </div>
+
+              <!-- Reason -->
+              <div class="form-group">
+                <label for="reason">Reason</label>
+                <textarea class="form-control" id="reason" name="reason" rows="3"
+                  placeholder="Enter the reason for leave">{{ leave.reason|default:'' }}</textarea>
+              </div>
+
+              <!-- Approval Section -->
+              <div class="form-group">
+                <label for="approver">Leave Approver</label>
+                <select class="form-select" id="approver" name="approver">
+                  <option value="">Select Approver</option>
+                  {% for approver in approvers %}
+                  <option value="{{ approver.id }}" {% if leave and leave.approver.id == approver.id %}selected{% endif %}>
+                    {{ approver.name }}
+                  </option>
+                  {% endfor %}
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="approverName">Leave Approver</label>
+                <input type="email" class="form-control" id="approverName" name="approver_email"
+                  placeholder="Enter approver email" value="{{ leave.approver_email|default:'' }}">
+              </div>
+
+              <div class="form-group">
+                <label for="approverName">Approver Name</label>
+                <input type="text" class="form-control" id="approverName" name="approver_name"
+                  placeholder="Enter approver name" value="{{ leave.approver_name|default:'' }}">
+              </div>
+
+              <!-- Posting Date (readonly, default today) -->
+              <div class="form-group">
+                <label for="postingDate">Posting Date</label>
+                <input type="date" class="form-control" id="postingDate" name="posting_date"
+                  value="{{ today|date:'Y-m-d' }}" readonly>
+              </div>
+
+              <button type="submit" class="btn btn-primary me-2">Submit</button>
+              <button type="reset" class="btn btn-light">Cancel</button>
+            </form>
+
+            {% if messages %}
+              {% for message in messages %}
+                {% if message.tags %}
+                  <script>alert("{{ message }}")</script>
+                {% endif %}
+              {% endfor %}
+            {% endif %}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}

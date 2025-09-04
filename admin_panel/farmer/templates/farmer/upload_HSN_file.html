@@ -1,0 +1,14 @@
+{% extends "dashboard/base.html" %}
+
+{% block start %}
+
+<h2>Upload HSN code sheet</h2>
+<form method="post" enctype="multipart/form-data">
+    {% crsf_token %}
+    <button type="submit">Upload</button>
+</form>
+{% for message in messages %}
+<div>{{message}}</div>
+{% endfor %}
+
+{% endblock %}

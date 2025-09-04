@@ -1,0 +1,359 @@
+{% extends "dashboard/base.html" %}
+
+{% block start %}
+<style>
+    /* Hide inactive steps */
+    .form-step {
+        display: none;
+
+    }
+
+    .form-step.active {
+        display: block;
+        margin: 25px;
+    }
+</style>
+
+<div class="main-panel">
+    <div class="content-wrapper">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 grid-margin stretch-card">
+                <div class="card">
+                    <div class="card-body">
+                        <h4 class="card-title">Farmer Registration (FPO)</h4>
+                        <p class="card-description">Fill details step by step</p>
+
+                        <form class="forms-sample" method="POST">
+                            {% csrf_token %}
+
+                            <!-- ====== Farmer Basic Details ======= -->
+                            <div class="form-step active">
+                                <h5>Farmer Details</h5>
+                                <div class="form-group">
+                                    <label>Unique Code *</label>
+                                    <input type="text" class="form-control" name="unique_code" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Tracenet Code *</label>
+                                    <input type="text" class="form-control" name="tracenet_code" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Farmer Name *</label>
+                                    <input type="text" class="form-control" name="farmer_name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Father's Name *</label>
+                                    <input type="text" class="form-control" name="father_name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Last Name *</label>
+                                    <input type="text" class="form-control" name="last_name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Gender *</label>
+                                    <select class="form-control" name="gender" required>
+                                        <option value="">-- Select --</option>
+                                        <option>Male</option>
+                                        <option>Female</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Mobile No. *</label>
+                                    <input type="tel" class="form-control" name="mobile" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Aadhaar Number *</label>
+                                    <input type="text" class="form-control" name="aadhaar" required>
+                                </div>
+                            </div>
+
+
+                            <!-- ============ Address & Land Details =========== -->
+
+                            <div class="form-step">
+                                <h5>Address & Land</h5>
+
+                                <div class="form-group">
+                                    <label>Village *</label>
+                                    <input type="text" class="form-control" name="village" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>City</label>
+                                    <input type="text" class="form-control" name="city" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Tahsil/Taluka</label>
+                                    <input type="text" class="form-control" name="taluka" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>District *</label>
+                                    <input type="text" class="form-control" name="district" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>PIN Code *</label>
+                                    <input type="text" class="form-control" name="pincode" required>
+                                </div>
+                                <!-- <div class="form-group">
+                                    <label>State</label>
+                                    <select class="form-control" name="state" required>
+                                        <option>Gujarat</option>
+                                        <option>Maharastra</option>
+                                    </select>
+                                </div> -->
+                                <div class="form-group">
+                                    <label>State *</label>
+                                    <select class="form-control" name="state" required>
+                                        <option value="">-- Select --</option>
+                                        {% for state in states %}
+                                        <option value="{{ state.id }}">{{ state.name }}</option>
+                                        {% endfor %}
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Total Area (HA) *</label>
+                                    <input type="number" step="0.01" class="form-control" name="total_area" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Actually Organic Area (HA) *</label>
+                                    <input type="number" step="0.01" class="form-control" name="organic_area" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Date of Last Use of Forbidden Products *</label>
+                                    <input type="date" class="form-control" name="last_forbidden_date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Date of Registration *</label>
+                                    <input type="date" class="form-control" name="registration_date" required>
+                                </div>
+                            </div>
+                    </div>
+                    <!-- ======= Famer Land Indetification ======= -->
+
+                    <div class="form-step">
+                        <h5>Land Indentification</h5>
+                        <div class="form-group">
+                            <label>khasara No / Filed no.</label>
+                            <input type="text" class="form-control" name="khasara_no">
+                        </div>
+                        <div class="form-group">
+                            <label>Current Organic Status</label>
+                            <select class="form-control" name="organic_status">
+                                <option>C1</option>
+                                <option>C2</option>
+                                <option>C3</option>
+                                <option>Organic</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Latitude</label>
+                            <input type="text" class="form-control" name="latitude">
+                        </div>
+                        <div class="form-group">
+                            <label>Longitude</label>
+                            <input type="text" class="form-control" name="longitude">
+                        </div>
+                        <div class="form-group">
+                            <label>Area (in Acres) *</label>
+                            <input type="number" step="0.01" class="form-control" name="area_acres" required>
+                        </div>
+
+                    </div>
+
+
+                    <!-- ========== Seed/Seedling Management ============ -->
+
+                    <div class="form-step">
+                        <h5>Seed/Seedling Management</h5>
+                        <div class="form-group">
+                            <label>Name of crop.</label>
+                            <input type="text" class="form-control" name="crop_name">
+                        </div>
+                        <div class="form-group">
+                            <label>Status</label>
+                            <select class="form-control" name="status">
+                                <option>Treatead</option>
+                                <option>Untreated</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- =========== Fertility Management ============= -->
+                    <div class="form-step">
+                        <h5>Fertility Management</h5>
+
+                        <div class="form-group">
+                            <label>Input Name</label>
+                            <input type="text" class="form-control" name="fertility_input">
+                        </div>
+                        <div class="form-group">
+                            <label>Source of Input</label>
+                            <input type="text" class="form-control" name="fertility_source">
+                        </div>
+                    </div>
+
+                    <!-- ========== Pest, Weed & Disease Management ============ -->
+
+                    <div class="form-step">
+                        <h5>Pest, Weed & Disease Management</h5>
+                        <div class="form-group">
+                            <label>Name of Input</label>
+                            <input type="text" class="form-control" name="pest_farm">
+                        </div>
+                        <div class="form-group">
+                            <label>Source of Input</label>
+                            <input type="text" class="form-control" name="pest_source">
+                        </div>
+                        <div class="form-group">
+                            <label>Farm Irrigation</label>
+                            <select class="form-control" name="irrigation">
+                                <option>Rainfed</option>
+                                <option>Irrigated</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- ========Season wise crop details ======== -->
+
+                    <div class="form-step">
+                        <h5>Crop Details</h5>
+                        <div class="form-group">
+                            <label>Season *</label>
+                            <select class="form-control" name="season[]">
+                                <option value="">-- Select --</option>
+                                <option>Rabi</option>
+                                <option>Kharif</option>
+                                <option>Zaid</option>
+                                <option>Pernnial</option>
+                            </select>
+                        </div>
+                         <div class="form-group">
+                            <label>Crop Name *</label>
+                            <select class="form-control" name="crop_id" id="cropSelect" required>
+                                <option value="">-- Select --</option>
+                                {% for crop in crops %}
+                                <option value="{{ crop.id }}">{{ crop.name }}</option>
+                                {% endfor %}
+                            </select>
+                        </div>
+
+                       <!-- <div class="form-group">
+                            <label>HSN Code</label>
+                            <input type="text" class="form-control" id="hsn_code" readonly>
+                            <input type="hidden" name="hsn_id" id="hsn_id">
+                        </div> -->
+
+                        <div class="form-group">
+                            <label>HSN code</label>
+                            <input type="text" class="form-control" name="hsn_code">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Area (HA) *</label>
+                            <input type="number" step="0.01" class="form-control" name="area" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Date of Sowing</label>
+                            <input type="date" class="form-control" name="sowing_date">
+                        </div>
+                        <div class="form-group">
+                            <label>Date of Harvest</label>
+                            <input type="date" class="form-control" name="harvest_date">
+                        </div>
+                        <div class="form-group">
+                            <label>Estimated Yield (Qt/Ha)</label>
+                            <input type="text" class="form-control" name="yield">
+                        </div>
+                        <div class="form-group">
+                            <label>Estimated Yield (Qt/Ha)</label>
+                            <input type="text" class="form-control" name="area_acres">
+                        </div>
+
+                    </div>
+
+                    <!-- ======= Inspection ========== -->
+                    <div class="form-step">
+                        <h5>Inspection</h5>
+                        <div class="form-group">
+                            <label>Type of Inspection</label>
+                            <input type="text" class="form-control" name="inspection_type">
+                        </div>
+                        <div class="form-group">
+                            <label>Date of Inspection</label>
+                            <input type="date" class="form-control" name="inspection_date">
+                        </div>
+                        <div class="form-group">
+                            <label>Inspector Name</label>
+                            <input type="text" class="form-control" name="inspector_name">
+                        </div>
+                        <div class="form-group">
+                            <label>Result of Internal Inspection</label>
+                            <select class="form-control" name="inspector_result">
+                                <option>Approved</option>
+                                <option>Reject</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="mt-2 mb-4 d-flex justify-content-end">
+                        <button type="button" class="btn btn-light px-4 me-3" id="prevBtn" onclick="changeStep(-1)"
+                            disabled>Previous</button>
+                        <button type="button" class="btn btn-success px-4" id="nextBtn"
+                            onclick="changeStep(1)">Next</button>
+                    </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+<script>
+    const steps = document.querySelectorAll(".form-step");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    let currentStep = 0;
+
+    function changeStep(n) {
+        // If button says Submit and user clicks next, submit form
+        if (nextBtn.textContent === "Submit" && n === 1) {
+            document.querySelector(".forms-sample").submit();
+            return;
+        }
+
+        // Hide current step
+        steps[currentStep].classList.remove("active");
+        // Move step index
+        currentStep += n;
+        // Show new step
+        steps[currentStep].classList.add("active");
+
+        // Update button states
+        prevBtn.disabled = currentStep === 0;
+        nextBtn.textContent = currentStep === steps.length - 1 ? "Submit" : "Next";
+    }
+
+
+    // document.getElementById('cropSelect').addEventListener('change', function () {
+    //     const selectedOption = this.options[this.selectedIndex];
+    //     const hsnCode = selectedOption.getAttribute('data-hsn');
+
+    //     if (hsnCode) {
+    //         document.getElementById('hsn_code').value = hsnCode;
+    //         document.getElementById('hsn_id').value = hsnCode;  // agar hidden field backend ko bhejna hai
+    //     } else {
+    //         document.getElementById('hsn_code').value = '';
+    //         document.getElementById('hsn_id').value = '';
+    //     }
+    // });
+
+
+
+</script>
+{% endblock %}
